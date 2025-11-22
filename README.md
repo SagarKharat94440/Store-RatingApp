@@ -241,24 +241,6 @@ store-rating-app/
 - Input validation on both client and server
 - SQL injection prevention
 
-## 📝 Best Practices Implemented
-
-- Modular code structure
-- Separation of concerns
-- RESTful API design
-- Proper error handling
-- Input validation
-- Secure authentication
-- Clean code principles
-- Responsive design patterns
-
-## 🚀 Deployment
-
-The application can be deployed on various platforms:
-
-- **Frontend:** Vercel, Netlify, or any static hosting
-- **Backend:** Heroku, Render, or any Node.js hosting
-- **Database:** SQLite (for development) or migrate to PostgreSQL/MySQL for production
 
 ## 📄 License
 
